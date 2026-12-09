@@ -366,6 +366,8 @@
       <button class="chip" data-go="student">🎒 학생지한</button>
       <button class="chip" data-go="hanbok">🌸 선비지한</button>
       <button class="chip" data-go="gentle">📚 신사지한</button>
+      <button class="chip" data-go="daily">🍼 일상지한</button>
+      <button class="chip" data-go="xmas">🎄 산타지한</button>
     </div>
     <p class="chips-hint">눌러서 지한이의 다른 모습을 구경해 보세요 👀</p>
   </section>
@@ -543,10 +545,20 @@
     { n: 7,  c: 'student', cap: '골목길 탐험 중' },
     { n: 10, c: 'hanbok',  cap: '꽃이 예뻐요' },
     { n: 5,  c: 'student', cap: '진지한 지한' },
+    { n: 21, c: 'xmas',    cap: '메리 크리스마스!' },
+    { n: 15, c: 'daily',   cap: '까르르 웃음 폭발' },
+    { n: 20, c: 'bear',    cap: '곰돌이 모자 쓰고 꾸벅' },
+    { n: 19, c: 'daily',   cap: '아빠 품이 제일 좋아' },
+    { n: 17, c: 'xmas',    cap: '지한이가 셋이라면?' },
+    { n: 22, c: 'daily',   cap: '토끼 모자 쓰고 외식' },
+    { n: 18, c: 'daily',   cap: '장난감 탐구 중' },
+    { n: 16, c: 'daily',   cap: '비니 쓰고 나들이' },
+    { n: 23, c: 'daily',   cap: '딸랑이 두 개 동시에' },
   ];
   const cats = [
     ['all','전체'],['bear','🧸 곰돌지한'],['paris','🎀 샤넬지한'],
     ['student','🎒 학생지한'],['hanbok','🌸 선비지한'],['gentle','📚 신사지한'],
+    ['daily','🍼 일상지한'],['xmas','🎄 산타지한'],
   ];
   const file = (n, t) => `images/${String(n).padStart(2,'0')}${t ? '_t' : ''}.jpg`;
   const grid = $('#grid'), tabs = $('#tabs');
