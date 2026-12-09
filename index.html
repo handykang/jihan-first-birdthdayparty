@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="지한이의 돌잔치에 초대합니다 🎂">
 <meta property="og:description" content="12월 26일(토) 오전 11:30 시작 · 베스타 뷔페 10층 라이라룸">
-<meta property="og:image" content="https://gyeongseokkang.github.io/jihan-first-birdthdayparty/images/og.jpg">
+<meta property="og:image" content="https://handykang.github.io/jihan-first-birdthdayparty/images/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#FFF6EA">
@@ -366,6 +366,8 @@
       <button class="chip" data-go="student">🎒 학생지한</button>
       <button class="chip" data-go="hanbok">🌸 선비지한</button>
       <button class="chip" data-go="gentle">📚 신사지한</button>
+      <button class="chip" data-go="daily">🍼 일상지한</button>
+      <button class="chip" data-go="xmas">🎄 산타지한</button>
     </div>
     <p class="chips-hint">눌러서 지한이의 다른 모습을 구경해 보세요 👀</p>
   </section>
@@ -532,21 +534,26 @@
     { n: 14, c: 'gentle',  cap: '비눗방울 잡을 거야!' },
     { n: 9,  c: 'hanbok',  cap: '선비지한' },
     { n: 3,  c: 'bear',    cap: '곰돌이 친구들과' },
-    { n: 6,  c: 'student', cap: '학생지한' },
+    { n: 5,  c: 'student', cap: '학생지한' },
     { n: 1,  c: 'paris',   cap: '샤넬지한' },
-    { n: 12, c: 'gentle',  cap: '책을 좋아하는 꼬마 신사' },
-    { n: 8,  c: 'student', cap: '안녕하세요~' },
-    { n: 11, c: 'hanbok',  cap: '차 한 잔 하실래요?' },
-    { n: 2,  c: 'paris',   cap: '까르르 까르르' },
-    { n: 4,  c: 'bear',    cap: '곰돌이 사이 쏙' },
-    { n: 13, c: 'gentle',  cap: '서재의 꼬마 신사' },
+    { n: 21, c: 'xmas',    cap: '메리 크리스마스!' },
+    { n: 27, c: 'daily',   cap: '함박웃음 한 스푼' },
     { n: 7,  c: 'student', cap: '골목길 탐험 중' },
-    { n: 10, c: 'hanbok',  cap: '꽃이 예뻐요' },
-    { n: 5,  c: 'student', cap: '진지한 지한' },
+    { n: 20, c: 'bear',    cap: '곰돌이 모자 쓰고 꾸벅' },
+    { n: 17, c: 'xmas',    cap: '지한이가 셋이라면?' },
+    { n: 19, c: 'daily',   cap: '아빠 품이 제일 좋아' },
+    { n: 25, c: 'daily',   cap: '수영장에서 까르르' },
+    { n: 15, c: 'daily',   cap: '까르르 웃음 폭발' },
+    { n: 31, c: 'daily',   cap: '턱 괴고 생각 중' },
+    { n: 22, c: 'daily',   cap: '토끼 모자 쓰고 외식' },
+    { n: 18, c: 'daily',   cap: '장난감 탐구 중' },
+    { n: 30, c: 'daily',   cap: '침대 위 배밀이' },
+    { n: 23, c: 'daily',   cap: '딸랑이 두 개 동시에' },
   ];
   const cats = [
     ['all','전체'],['bear','🧸 곰돌지한'],['paris','🎀 샤넬지한'],
     ['student','🎒 학생지한'],['hanbok','🌸 선비지한'],['gentle','📚 신사지한'],
+    ['daily','🍼 일상지한'],['xmas','🎄 산타지한'],
   ];
   const file = (n, t) => `images/${String(n).padStart(2,'0')}${t ? '_t' : ''}.jpg`;
   const grid = $('#grid'), tabs = $('#tabs');
